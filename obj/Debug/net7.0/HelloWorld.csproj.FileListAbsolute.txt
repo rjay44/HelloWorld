@@ -1,0 +1,15 @@
+/Users/riyadeshpande/Projects/HelloWorld/bin/Debug/net7.0/HelloWorld
+/Users/riyadeshpande/Projects/HelloWorld/bin/Debug/net7.0/HelloWorld.deps.json
+/Users/riyadeshpande/Projects/HelloWorld/bin/Debug/net7.0/HelloWorld.runtimeconfig.json
+/Users/riyadeshpande/Projects/HelloWorld/bin/Debug/net7.0/HelloWorld.dll
+/Users/riyadeshpande/Projects/HelloWorld/bin/Debug/net7.0/HelloWorld.pdb
+/Users/riyadeshpande/Projects/HelloWorld/obj/Debug/net7.0/HelloWorld.csproj.AssemblyReference.cache
+/Users/riyadeshpande/Projects/HelloWorld/obj/Debug/net7.0/HelloWorld.GeneratedMSBuildEditorConfig.editorconfig
+/Users/riyadeshpande/Projects/HelloWorld/obj/Debug/net7.0/HelloWorld.AssemblyInfoInputs.cache
+/Users/riyadeshpande/Projects/HelloWorld/obj/Debug/net7.0/HelloWorld.AssemblyInfo.cs
+/Users/riyadeshpande/Projects/HelloWorld/obj/Debug/net7.0/HelloWorld.csproj.CoreCompileInputs.cache
+/Users/riyadeshpande/Projects/HelloWorld/obj/Debug/net7.0/HelloWorld.dll
+/Users/riyadeshpande/Projects/HelloWorld/obj/Debug/net7.0/refint/HelloWorld.dll
+/Users/riyadeshpande/Projects/HelloWorld/obj/Debug/net7.0/HelloWorld.pdb
+/Users/riyadeshpande/Projects/HelloWorld/obj/Debug/net7.0/HelloWorld.genruntimeconfig.cache
+/Users/riyadeshpande/Projects/HelloWorld/obj/Debug/net7.0/ref/HelloWorld.dll
